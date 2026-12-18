@@ -1,0 +1,10 @@
+{
+  "id":"desktop",
+  "title":"Phase 1 desktop",
+  "owner":"Codex",
+  "priority":"High",
+  "status":"In progress",
+  "notes":"Manage two local projects without having to open their status files in an editor.",
+  "tasks":["[x] Import local project documents and team roles","[x] Build the decision inbox and report reader","[x] Verify the packaged Mac app","[ ] Try the review workflow as project owner"],
+  "links":[".team/reports/briefing.html",".team/decisions/practice.json"]
+}

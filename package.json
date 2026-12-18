@@ -1,0 +1,26 @@
+{
+  "name": "agents-workflow",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash build.sh",
+    "check": "tsc --noEmit",
+    "test": "bash tests/run.sh"
+  },
+  "dependencies": {
+    "dompurify": "3.4.18",
+    "lucide-react": "0.577.0",
+    "marked": "16.4.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "esbuild": "0.28.2",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  }
+}

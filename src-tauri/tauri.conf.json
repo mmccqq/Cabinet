@@ -1,0 +1,13 @@
+{
+  "$schema":"https://schema.tauri.app/config/2",
+  "productName":"Agents Workflow",
+  "version":"0.2.1",
+  "identifier":"local.agents.workflow.desk",
+  "build":{"frontendDist":"../build/frontend"},
+  "app":{
+    "withGlobalTauri":true,
+    "windows":[{"label":"main","title":"Agents Workflow","width":1270,"height":820,"minWidth":900,"minHeight":620,"center":true,"visible":false}],
+    "security":{"csp":"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; base-uri 'none'; form-action 'none'"}
+  },
+  "bundle":{"active":true,"targets":["app"],"icon":["icons/icon.png","icons/icon.icns"],"macOS":{"minimumSystemVersion":"12.0"}}
+}

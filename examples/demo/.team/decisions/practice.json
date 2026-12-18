@@ -1,0 +1,11 @@
+{
+ "id":"practice-review","sample":true,"version":1,"author":"Project Lead","title":"Choose your briefing preferences","priority":"Low",
+ "summary":"Try reviewing an agent proposal. These example answers are saved in local history only. They do not change your settings.",
+ "impact":"Practice accepting part of a proposal, deferring the rest and revisiting your response.",
+ "evidence":[".team/reports/briefing.html"],
+ "questions":[
+  {"label":"Which items would you review first?","multiple":true,"options":["Decisions blocking work","Unresolved risks","New agent reports"],"recommendation":"Begin with work that is blocked."},
+  {"label":"How much time should the briefing cover?","options":["Two minutes","Ten minutes","Everything"]},
+  {"label":"What should the lead leave out?"}
+ ]
+}

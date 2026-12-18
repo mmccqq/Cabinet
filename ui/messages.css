@@ -1,0 +1,157 @@
+main.messagesMain {
+  padding: 0;
+  display: flex;
+  overflow: hidden;
+}
+.messagesMain .inner {
+  padding: 0;
+  max-width: none;
+  margin: 0;
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.messages {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+.sessionList {
+  padding: 19px 14px;
+  background: #fcfcfe;
+  border-right: 1px solid var(--line);
+  width: clamp(236px, 22vw, 330px);
+  overflow: auto;
+  flex-shrink: 0;
+}
+.sessionList .session {
+  width: 100%;
+  margin: 4px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+.sessionList .selected {
+  border-color: #aca2f0;
+  background: #f0eeff;
+}
+.sessionList .session span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-weight: 400;
+}
+.sessionList .bind {
+  width: 100%;
+  margin-bottom: 10px;
+  color: var(--accent);
+}
+.sessionList .muted {
+  font-size: 12px;
+}
+.chatBlank {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  text-align: center;
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+  overflow-wrap: anywhere;
+}
+.chatBlank p {
+  max-width: 395px;
+}
+.chatBlank svg {
+  width: 42px;
+  height: 42px;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+.thread {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+.threadTitle {
+  border-bottom: 1px solid var(--line);
+  padding: 15px 22px;
+}
+.threadTitle small {
+  display: block;
+  font:
+    11px ui-monospace,
+    monospace;
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.feed {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+  padding: 18px 6%;
+  user-select: text;
+}
+.bubble {
+  width: fit-content;
+  max-width: 96%;
+  margin: 8px 0 24px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.bubble small {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-weight: 600;
+}
+.bubble.user {
+  margin-left: auto;
+  background: #f1effe;
+  border-radius: 14px;
+  padding: 11px 17px;
+  max-width: 86%;
+}
+.composer {
+  margin: 12px 5% 22px;
+  padding: 10px 15px;
+  border: 1px solid #d4d3e6;
+  box-shadow: 0 4px 15px #29234c0a;
+  border-radius: 14px;
+}
+.composer textarea {
+  border: 0 !important;
+  resize: vertical;
+  min-height: 65px;
+  max-height: 180px;
+  font-size: 14px !important;
+  outline: none;
+  padding: 6px 0 !important;
+}
+.composer:focus-within {
+  border-color: #9186e4;
+}
+.thread .delivery,
+.thread .warn {
+  margin: 4px 5%;
+  font-size: 13px;
+}
+.thread .delivery {
+  color: var(--muted);
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}

@@ -1,0 +1,26 @@
+node_modules/
+build/
+dist/
+.DS_Store
+.team/responses/
+src-tauri/target/
+src-tauri/gen/
+
+# Local project data, early design notes and editor state
+/.team/
+/.agents/
+/.codex/
+/agents-workflow.html
+/ideas.md
+.vscode/
+.idea/
+.env
+.env.*
+*.sqlite*
+*.pem
+*.key
+.team/acks/
+.team/acknowledgments/
+
+# External reference checkout
+/orca/
